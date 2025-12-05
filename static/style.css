@@ -186,7 +186,9 @@ html.dark .light-icon { display: block; }
 /* --- Hero Section --- */
 #home {
     min-height: 100vh;
-    padding-top: 5rem;
+    height: auto;          
+    padding-top: 7rem;     
+    padding-bottom: 6rem;   
     display: flex;
     align-items: center;
     position: relative;
